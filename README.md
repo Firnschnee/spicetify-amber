@@ -3,7 +3,7 @@
 A minimal [Spicetify](https://spicetify.app) theme for the Spotify desktop client. It keeps Spotify's stock dark look and changes two things:
 
 - Spotify green becomes the amber from [FoxOne](https://github.com/Firnschnee/FoxOne): `#fabd2f` for text and icons, `#d79921` for surfaces, `#ffda85` for hover.
-- The purple header of Liked Songs (`#5038a0`) becomes a neutral dark grey, `#242424`.
+- Page headers lose their cover-derived colour: Liked Songs purple and the colour Spotify extracts from every other cover become a neutral dark grey, `#242424`. This covers the header, the action bar below it and the sticky top bar. Header images stay.
 
 Everything else (backgrounds, text, cards) stays at Spotify's defaults.
 
