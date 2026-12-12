@@ -1,0 +1,27 @@
+/* Amber - Spicetify theme
+   Spotify green -> FoxOne amber (#fabd2f, surfaces #d79921, hover #ffda85).
+   Liked Songs header: purple #5038a0 -> #242424. */
+
+/* Accent surfaces (play button etc.): Spotify hard-codes the hover and
+   pressed shades in green, so color.ini does not reach them. */
+.encore-dark-theme .encore-bright-accent-set,
+.encore-dark-theme .encore-positive-set,
+.encore-light-theme .encore-bright-accent-set,
+.encore-light-theme .encore-positive-set {
+  --background-highlight: #ffda85 !important;
+  --background-press: #d79921 !important;
+  --background-elevated-base: #ffda85 !important;
+  --background-elevated-highlight: #ffda85 !important;
+  --background-elevated-press: #d79921 !important;
+  --decorative-subdued: #d79921 !important;
+}
+
+/* Liked Songs: Spotify sets the page colour #5038a0 as an inline style.
+   The browser serialises it as rgb(...), a custom property keeps the hex.
+   Catch both forms. */
+[style*="80, 56, 160"],
+[style*="5038a0" i] {
+  background-color: #242424 !important;
+  --background-color: #242424 !important;
+  --background-base: #242424 !important;
+}
