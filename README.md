@@ -27,7 +27,8 @@ After a Spotify update the theme is gone from the client until you run `spicetif
 ## Files
 
 - `Amber/color.ini`: Spicetify's default colour scheme with the two greens replaced.
-- `Amber/user.css`: the parts `color.ini` cannot reach. Spotify hard-codes the hover and pressed shades of its accent buttons, and it sets the Liked Songs colour as an inline style at runtime.
+- `Amber/user.css`: the parts `color.ini` cannot reach. Spotify hard-codes the hover and pressed shades of its accent buttons, sets the Liked Songs colour as an inline style at runtime, and draws the "now playing" equaliser as a green GIF. The theme swaps that GIF for an amber copy embedded as a data URI.
+- `tools/recolor_equaliser.py`: regenerates the amber equaliser from Spotify's own files by editing the GIF's colour table. Run it with the path to `Spotify\Apps\xpui\images` and paste the output into `user.css`.
 
 ## Known gaps
 
